@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "517848950760",
+    "project_id": "laptrinhandroid-201b6",
+    "storage_bucket": "laptrinhandroid-201b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517848950760:android:e9172984ea4247b0c5265d",
+        "android_client_info": {
+          "package_name": "com.example.lib_firestore_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh07DfmRbG1xZ1NIggy1XYZGL5iJw2FP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517848950760:android:afad98697a8599fac5265d",
+        "android_client_info": {
+          "package_name": "com.example.library_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh07DfmRbG1xZ1NIggy1XYZGL5iJw2FP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517848950760:android:802ca93f2ae55666c5265d",
+        "android_client_info": {
+          "package_name": "com.example.s2251172353"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh07DfmRbG1xZ1NIggy1XYZGL5iJw2FP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
